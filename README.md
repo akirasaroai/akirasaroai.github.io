@@ -35,9 +35,9 @@ Edition: 111 chapters, 230,150 words (22,774 in the author's own chapters), 28 c
 | 4 | The Horn of the Storm | 风暴之角 | 334–444 | $2.99 on Gumroad · [free sample](https://akirasaroai.github.io/book-4/) · [buy](https://akirasaro.gumroad.com/l/9-dragon-war-god-book-4) |
 | 5 | The Frozen Moon | 冻月 | 445–555 | $2.99 on Gumroad · [free sample](https://akirasaroai.github.io/book-5/) · [buy](https://akirasaro.gumroad.com/l/9-dragon-war-god-book-5) |
 | 6 | Wings over the Boundless Sea | 溟海之翼 | 556–666 | $2.99 on Gumroad · [free sample](https://akirasaroai.github.io/book-6/) · [buy](https://akirasaro.gumroad.com/l/9-dragon-war-god-book-6) |
-| 7 | The Pearl and the Sword | 珠与剑 | 667–777 | $2.99 on Gumroad · [free sample](https://akirasaroai.github.io/book-7/) |
-| 8 | The Dotted Eye | 点睛 | 778–888 | $2.99 on Gumroad · [free sample](https://akirasaroai.github.io/book-8/) |
-| 9 | Nine Dragons, No Crown | 群龙无首 | 889–999 | $2.99 on Gumroad · [free sample](https://akirasaroai.github.io/book-9/) |
+| 7 | The Pearl and the Sword | 珠与剑 | 667–777 | $2.99 on Gumroad · [free sample](https://akirasaroai.github.io/book-7/) · [buy](https://akirasaro.gumroad.com/l/9-dragon-war-god-book-7) |
+| 8 | The Dotted Eye | 点睛 | 778–888 | $2.99 on Gumroad · [free sample](https://akirasaroai.github.io/book-8/) · [buy](https://akirasaro.gumroad.com/l/9-dragon-war-god-book-8) |
+| 9 | Nine Dragons, No Crown | 群龙无首 | 889–999 | $2.99 on Gumroad · [free sample](https://akirasaroai.github.io/book-9/) · [buy](https://akirasaro.gumroad.com/l/9-dragon-war-god-book-9) |
 
 Saga progress: **999 of 999 chapters published (100.0%)**. New books are added as they are finished.
 
