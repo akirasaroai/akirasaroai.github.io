@@ -37,9 +37,9 @@ Edition: 111 chapters, 230,150 words (22,774 in the author's own chapters), 28 c
 | 6 | Wings over the Boundless Sea | 溟海之翼 | 556–666 | $2.99 on Gumroad · [free sample](https://akirasaroai.github.io/book-6/) · [buy](https://akirasaro.gumroad.com/l/9-dragon-war-god-book-6) |
 | 7 | The Pearl and the Sword | 珠与剑 | 667–777 | $2.99 on Gumroad · [free sample](https://akirasaroai.github.io/book-7/) |
 | 8 | The Dotted Eye | 点睛 | 778–888 | $2.99 on Gumroad · [free sample](https://akirasaroai.github.io/book-8/) |
-| 9 | Nine Dragons, No Crown | 群龙无首 | 889–999 | Being written |
+| 9 | Nine Dragons, No Crown | 群龙无首 | 889–999 | $2.99 on Gumroad · [free sample](https://akirasaroai.github.io/book-9/) |
 
-Saga progress: **888 of 999 chapters published (88.9%)**. New books are added as they are finished.
+Saga progress: **999 of 999 chapters published (100.0%)**. New books are added as they are finished.
 
 ## What's on the site
 
